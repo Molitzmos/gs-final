@@ -1,0 +1,7 @@
+QA o Quality Assurance tiene la tarea de garantizar que el producto funciona correctamente y a los estandares previstos, en UI/UX.
+
+Testing se encarga de poner a prueba los limites del producto, asegurarse que las funcionalidades hacen lo que dicen y deben hacer
+y no hay fallas. Por ejemplo, si hay un requerimiento que indica que no se puede enviar un mensaje luego de las 14:00, probar si
+efectivamente funciona de esa manera y no hay forma de que un usuario logre sortearlo, ya sea a proposito o por accidente.
+
+Modelo cascada
