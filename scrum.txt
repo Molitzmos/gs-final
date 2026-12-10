@@ -1,0 +1,7 @@
+Un Scrum es un framework agil compuesto de 3 roles: el cliente, el lider y el equipo.
+Se lleva adelante organizando sprints, los cuales pueden tener una duracion de 1 semana, 2 semanas o 1 mes.
+En estas ceremonias, el lider primero define lo qué se llevará adelante en el sprint;
+ya en proceso, el equipo se reune para comentar lo que se realizó previamente y lo que se va a realizar a continuación;
+al finalizar se recibe el feedback y se prepara para comenzar el siguiente sprint.
+
+
