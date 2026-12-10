@@ -1,0 +1,4 @@
+Reglas de negocio y requerimientos funcionales se diferencian, el primero refiere al metodo a usar para captar el otro.
+Los requerimientos son solicitados por el cliente, las reglas de negocio nos indican entre otras cosas el qué y el cómo de estos.
+
+Tecnicas de relevamiento de requerimientos: encuesta, entrevista, feedback
